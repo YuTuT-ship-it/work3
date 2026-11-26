@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>晨光阅读会 · Morning Reading Club</title>
+<style>
+/* ===== 3. .page 样式：仅 background-color 可改，其余原样保留 ===== */
+.page {
+    display: inline-block;
+    background-color: #fefaf5;
+    box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+    text-align: left;
+    max-width: 720px;
+}
+
+/* 页面背景色：爱马仕橙 */
+body {
+    background-color: #FFA54C;
+    text-align: center;
+    padding: 20px;
+    font-family: "Microsoft YaHei", "Songti SC", serif;
+}
+
+.page {
+    padding: 30px 40px;
+    margin: 0 auto;
+}
+
+/* ===== 5.③ 并集选择器：所有标题统一风格 ===== */
+h1, h2, h3, h4, h5, h6 {
+    color: #993322;
+    text-align: center;
+    font-family: "KaiTi", "Songti SC", serif;
+}
+
+h1 {
+    font-size: 28px;
+    border-bottom: 2px dashed #d8b894;
+    padding-bottom: 15px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+/* ===== 5.① 后代选择器：div 里的 table 里的超级链接 ===== */
+div table a {
+    color: #227722;
+    font-weight: bold;
+}
+
+/* ===== 5.② 链接伪类 ===== */
+a:link {
+    text-decoration: none;
+}
+a:visited {
+    color: #662266;
+}
+a:hover {
+    text-decoration: underline;
+}
+a:active {
+    color: #ff4400;
+}
+
+/* ===== 5.⑤ 带类名的链接 ===== */
+a.red {
+    color: #c82423;
+    font-size: 17px;
+}
+a.blue {
+    color: #2357c8;
+    font-size: 17px;
+}
+
+/* ===== 5.④ ID 选择器：重要提示需强调 ===== */
+p#intro {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c82423;
+    background-color: #fdf1e0;
+    border-left: 5px solid #c82423;
+    padding: 10px 15px;
+}
+
+/* ===== 5.⑥ 伪元素 ===== */
+p::first-letter {
+    font-size: 2em;
+    font-weight: bold;
+    color: #993322;
+}
+div::first-line {
+    font-weight: bold;
+    color: #7a4a23;
+}
+
+/* 段落 */
+p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #4a3a2a;
+    text-indent: 2em;
+    margin: 12px 0;
+}
+
+/* 表格 */
+table {
+    width: 92%;
+    margin: 15px auto;
+    border-collapse: collapse;
+    background-color: #fffaf3;
+}
+th, td {
+    border: 1px solid #ddccbb;
+    padding: 10px 12px;
+    text-align: center;
+    font-size: 15px;
+}
+th {
+    background-color: #f3e2cd;
+    color: #7a4a23;
+    font-size: 16px;
+}
+
+/* 链接区 */
+.link-area {
+    text-align: center;
+    margin: 26px 0;
+    line-height: 2.4;
+}
+
+/* 底部公告 */
+.notice {
+    margin-top: 26px;
+    padding: 16px;
+    background-color: #f9f0e4;
+    border-top: 2px solid #e0cbb0;
+    font-size: 14px;
+    color: #5a4632;
+    line-height: 1.9;
+    text-indent: 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- ①顶部标题区 -->
+    <div>
+        <h1>晨光阅读会 · Morning Reading Club</h1>
+    </div>
+
+    <!-- ②活动介绍区 -->
+    <div>
+        <h2 id="intro">本周主题：清晨与文字相遇</h2>
+
+        <p>清晨的薄雾还没散尽，公园凉亭里已经亮起几盏小灯。我们带着自己的书，在鸟鸣与露水里坐下来，用一段安静的朗读开始新的一天。晨读不追求速度，只在意每一次翻页时心里那点微小的触动。阳光慢慢爬到书页上，文字也跟着有了温度。</p>
+
+        <p>每周六早上七点，我们会在城市中央公园的北凉亭集合，朗读散文、诗歌和短篇小说选段，然后围坐在一起交流各自的读书感悟。现场备有温水与简易坐垫，你可以带上自己正在读的书，也可以直接领一份社团准备的选段稿，从第一句开始读就好。</p>
+
+        <p id="intro">本次招新席位仅开放 20 个名额，报名成功以收到社团确认消息为准，请务必填写可以联系到你的手机号码！</p>
+    </div>
+
+    <!-- ③活动报名信息表格区 -->
+    <div>
+        <h3>晨读成员报名名单</h3>
+        <table>
+            <tr>
+                <th>编号</th>
+                <th>姓名</th>
+                <th>学院</th>
+                <th>联系方式</th>
+                <th>报名状态</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td>Lily</td>
+                <td>外国语学院</td>
+                <td>135****1234</td>
+                <td>已确认席位</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td>张明</td>
+                <td>文学院</td>
+                <td>136****5678</td>
+                <td>待确认</td>
+            </tr>
+            <tr>
+                <td>03</td>
+                <td>陈小雨</td>
+                <td>教育学院</td>
+                <td>137****9012</td>
+                <td>候补名单</td>
+            </tr>
+            <tr>
+                <td colspan="5"><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期晨读活动记录表</a></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ④页面链接区 -->
+    <div>
+        <div class="link-area">
+            <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期活动照片</a>
+            <br>
+            <a class="blue" href="job3.html">在线咨询活动详情</a>
+        </div>
+    </div>
+
+    <!-- ⑤底部公告区 -->
+    <div class="notice">
+        晨光阅读会地址：城市中央公园北凉亭，地铁三号线森林公园站 B 出口步行 5 分钟即可到达。<br>
+        活动时间：每周六早上 7:00 至 8:30，遇雨天活动顺延至下周，请留意社团群内通知。<br>
+        温馨提醒：参加晨读建议自带水杯与一本正在读的书，到场后请在签到表上登记姓名与联系方式。
+    </div>
+
+</div>
+
+</body>
+</html>
